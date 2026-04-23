@@ -1,0 +1,27 @@
+[workspace]
+resolver = "1"
+members = [
+    "cli",
+    "utils",
+    "network",
+    "protocol",
+    "acss",
+    "crypto/vss",
+    "crypto/hs",
+    "blsmain",
+    "types",
+    "config",
+    "crypto/acs",
+    "consensus/consensus2",
+    "consensus/consensus2/rbc",
+    "consensus/consensus3",
+]
+
+default-members = ["cli"]
+
+[profile.release]
+# debug = true
+lto = true
+
+[workspace.dependencies]
+tokio = { version = "1.47.0", features = ["full"] }

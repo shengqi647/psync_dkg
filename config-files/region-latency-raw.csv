@@ -1,0 +1,74 @@
+# Edge-list CSV format: source_region,destination_region,latency_ms
+# Source data mapped from:
+# ap-northeast-1=Tokyo
+# ap-southeast-1=Singapore
+# ca-central-1=Canada
+# eu-west-1=Ireland
+# us-east-1=N. Virginia
+# us-east-2=Ohio
+# us-west-1=N. California
+# us-west-2=Oregon
+ap-northeast-1,ap-northeast-1,1.24
+ap-northeast-1,ap-southeast-1,70.47
+ap-northeast-1,ca-central-1,152.96
+ap-northeast-1,eu-west-1,204.71
+ap-northeast-1,us-east-1,147.36
+ap-northeast-1,us-east-2,136.29
+ap-northeast-1,us-west-1,108.26
+ap-northeast-1,us-west-2,98.67
+ap-southeast-1,ap-northeast-1,69.64
+ap-southeast-1,ap-southeast-1,1.21
+ap-southeast-1,ca-central-1,225.54
+ap-southeast-1,eu-west-1,166.27
+ap-southeast-1,us-east-1,219.24
+ap-southeast-1,us-east-2,207.44
+ap-southeast-1,us-west-1,170.57
+ap-southeast-1,us-west-2,160.62
+ca-central-1,ap-northeast-1,155.91
+ca-central-1,ap-southeast-1,225.18
+ca-central-1,ca-central-1,1.13
+ca-central-1,eu-west-1,68.60
+ca-central-1,us-east-1,15.18
+ca-central-1,us-east-2,26.66
+ca-central-1,us-west-1,79.30
+ca-central-1,us-west-2,60.67
+eu-west-1,ap-northeast-1,203.29
+eu-west-1,ap-southeast-1,165.48
+eu-west-1,ca-central-1,68.67
+eu-west-1,eu-west-1,1.53
+eu-west-1,us-east-1,68.08
+eu-west-1,us-east-2,79.87
+eu-west-1,us-west-1,129.88
+eu-west-1,us-west-2,118.29
+us-east-1,ap-northeast-1,148.64
+us-east-1,ap-southeast-1,221.81
+us-east-1,ca-central-1,15.51
+us-east-1,eu-west-1,68.21
+us-east-1,us-east-1,1.88
+us-east-1,us-east-2,13.56
+us-east-1,us-west-1,73.94
+us-east-1,us-west-2,60.58
+us-east-2,ap-northeast-1,134.69
+us-east-2,ap-southeast-1,207.33
+us-east-2,ca-central-1,26.20
+us-east-2,eu-west-1,79.88
+us-east-2,us-east-1,13.77
+us-east-2,us-east-2,1.50
+us-east-2,us-west-1,66.62
+us-east-2,us-west-2,50.97
+us-west-1,ap-northeast-1,108.21
+us-west-1,ap-southeast-1,170.30
+us-west-1,ca-central-1,79.49
+us-west-1,eu-west-1,131.24
+us-west-1,us-east-1,73.85
+us-west-1,us-east-2,66.78
+us-west-1,us-west-1,1.76
+us-west-1,us-west-2,20.36
+us-west-2,ap-northeast-1,106.02
+us-west-2,ap-southeast-1,167.99
+us-west-2,ca-central-1,66.01
+us-west-2,eu-west-1,127.71
+us-west-2,us-east-1,65.58
+us-west-2,us-east-2,54.36
+us-west-2,us-west-1,23.31
+us-west-2,us-west-2,8.88

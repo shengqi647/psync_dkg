@@ -1,0 +1,48 @@
+[package]
+name = "consensus3"
+version = "0.1.0"
+authors = ["Alberto Sonnino <alberto@sonnino.com>"]
+edition = "2018"
+publish = false
+
+[dependencies]
+thiserror = "1.0.21"
+tokio = { version = "1.3.0", features = ["rt", "time", "macros", "sync", "full"] }
+ed25519-dalek = { version = "1.0.1", features = ["rand"] }
+log = "0.4.0"
+serde = { version = "1.0", features = ["derive"] }
+bytes = "1.0.1"
+bincode = "1.3.1"
+futures = "0.3.8"
+async-recursion = "1.0.0"
+base64 = "0.13.0"
+async-trait = "0.1.50"
+rand = { version = "0.7.3", features = ["std"] }
+
+tokio-util = { version = "0.7", features = ["codec"] }
+
+
+crypto = { package = "hs-crypto", path = "../../crypto/hs" }
+#network = { path = "../network" }
+#network = { path = "../network"}
+network = {package = "network", path = "../../network"}
+#mempool = { path = "../mempool" }
+protocol = {path = "../../protocol"}
+blstrs = { version = "0.6.1", features = ["serde"] }
+
+#serde = { version = "1.0.139", features = ["derive"] }
+
+clap = { version = "4.5.46", features = ["derive"] }
+anyhow = "1.0.99"
+sha2 = "0.9.9"
+lazy_static = "1.5.0"
+env_logger = "0.11.8"
+
+[dev-dependencies]
+tokio-util = { version = "0.7.3", features= ["codec"] }
+rand = "0.7.3"
+
+cli = { path = "../../cli"}
+
+[features]
+benchmark = []

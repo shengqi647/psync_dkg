@@ -1,0 +1,34 @@
+[package]
+name = "consensus2"
+version = "0.1.0"
+authors = ["hermitsage <dth.bht@gmail.com>"]
+edition = "2018"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+
+types = { package = "types", path="../../types"}
+crypto = { package = "crypto", path="../../crypto/acs"}
+tokio = { version = "1.20.0", features = ["full"] }
+
+serde = "1.0.70"
+
+log="*"
+
+reed-solomon-erasure = "4.0"
+
+# Local randomness
+rand = "0.6"
+rand_core = "0.6.4"
+rand_chacha = "0.3.1"
+
+# Big Integers for field operations
+async-trait = "0"
+futures-util = "0"
+
+# Polynomial Operations with FFT
+lambdaworks-math = "0.11.0"
+
+# Data parallelism
+rayon = "=1.10.0"

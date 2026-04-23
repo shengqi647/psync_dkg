@@ -1,0 +1,15 @@
+[package]
+name = "rbc2"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+crypto = { package = "crypto", path = "../../../crypto/acs" }
+types = { package = "types", path = "../../../types" }
+config = { package = "config", path = "../../../config" }
+tokio = { version = "1.20.0", features = ["full"] }
+serde = "1.0.70"
+log = "*"
+fnv = "1"
+anyhow = "1"
+network = { package = "network", path = "../../../network" }

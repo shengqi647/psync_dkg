@@ -1,0 +1,23 @@
+default_latency_ms: 0
+
+node_regions:
+  0: singapore
+  1: singapore
+  2: oregon
+  3: oregon
+
+region_latencies_ms:
+  singapore:
+    singapore: 0
+    oregon: 100
+  oregon:
+    singapore: 100
+    oregon: 0
+
+link_latencies_ms:
+  0:
+    1: 20
+  1:
+    2: 0
+  2:
+    3: 1000

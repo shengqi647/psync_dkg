@@ -1,0 +1,74 @@
+# Edge-list CSV format: source_region,destination_region,latency_ms
+# Valid regions:
+# Canada
+# Ireland
+# N. California
+# N. Virginia
+# Oregon
+# Ohio
+# Singapore
+# Tokyo
+Canada,Canada,0
+Canada,Ireland,70
+Canada,N. California,60
+Canada,N. Virginia,30
+Canada,Oregon,60
+Canada,Ohio,20
+Canada,Singapore,180
+Canada,Tokyo,130
+Ireland,Canada,70
+Ireland,Ireland,0
+Ireland,N. California,140
+Ireland,N. Virginia,80
+Ireland,Oregon,150
+Ireland,Ohio,90
+Ireland,Singapore,170
+Ireland,Tokyo,180
+N. California,Canada,60
+N. California,Ireland,140
+N. California,N. California,0
+N. California,N. Virginia,70
+N. California,Oregon,20
+N. California,Ohio,60
+N. California,Singapore,140
+N. California,Tokyo,90
+N. Virginia,Canada,30
+N. Virginia,Ireland,80
+N. Virginia,N. California,70
+N. Virginia,N. Virginia,0
+N. Virginia,Oregon,70
+N. Virginia,Ohio,20
+N. Virginia,Singapore,210
+N. Virginia,Tokyo,140
+Oregon,Canada,60
+Oregon,Ireland,150
+Oregon,N. California,20
+Oregon,N. Virginia,70
+Oregon,Oregon,0
+Oregon,Ohio,60
+Oregon,Singapore,100
+Oregon,Tokyo,90
+Ohio,Canada,20
+Ohio,Ireland,90
+Ohio,N. California,60
+Ohio,N. Virginia,20
+Ohio,Oregon,60
+Ohio,Ohio,0
+Ohio,Singapore,190
+Ohio,Tokyo,140
+Singapore,Canada,180
+Singapore,Ireland,170
+Singapore,N. California,140
+Singapore,N. Virginia,210
+Singapore,Oregon,100
+Singapore,Ohio,190
+Singapore,Singapore,0
+Singapore,Tokyo,70
+Tokyo,Canada,130
+Tokyo,Ireland,180
+Tokyo,N. California,90
+Tokyo,N. Virginia,140
+Tokyo,Oregon,90
+Tokyo,Ohio,140
+Tokyo,Singapore,70
+Tokyo,Tokyo,0
